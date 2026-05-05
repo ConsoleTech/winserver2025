@@ -18,6 +18,11 @@ def play():
             print("Please enter a valid number.\n")
             continue
 
+        if guess < 1 or guess > 100:
+            print("Please enter a number between 1 and 100.\n")
+            continue
+
+        # TODO: track and display the high score (fewest attempts to win) across games
         attempts += 1
 
         if guess == secret:
